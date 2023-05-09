@@ -16,3 +16,7 @@ inside:
 
 - `sources/xcode/Tools`
 - `sources/xcode/App/Tools`
+
+There is a `Makefile` command inside `sources/xcode`, to help with this.
+
+- `make permissions`
