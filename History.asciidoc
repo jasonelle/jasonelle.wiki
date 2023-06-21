@@ -1,0 +1,9 @@
+++++
+<a href="https://ninjas.cl">
+<img src="https://github.com/jasonelle/jasonelle/assets/292738/2aca9acb-dfd1-4098-a846-4476c6e64c06" width="300px" height="auto" alt="Ninjas.cl">
+</a>
+++++
+
+Jasonelle was created from scratch by https://ninjas.cl[Camilo Castro] in 2022.
+It was inspired by an older project called 
+https://github.com/jasonelle-archive/jasonelle-v2/wiki/History[*Jasonette*].
