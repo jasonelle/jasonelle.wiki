@@ -7,3 +7,5 @@
 Jasonelle was created from scratch by https://ninjas.cl[Camilo Castro] in 2022.
 It was inspired by an older project called 
 https://github.com/jasonelle-archive/jasonelle-v2/wiki/History[*Jasonette*].
+
+image:https://img.shields.io/badge/Proudly_Coded_in-🇨🇱_Chile-white?style=for-the-badge&logo=xcode&logoColor=white[Coded in Chile]
