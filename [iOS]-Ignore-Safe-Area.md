@@ -1,4 +1,4 @@
-Ignoring Safe Area is done by uncommenting the `.ignoresSafeArea(edges: .all)` in `WebViewRendererUI.swift` file
+Ignoring Safe Area is done by uncommenting (removing the `//` at the beggining of the line) the `.ignoresSafeArea(edges: .all)` in `WebViewRendererUI.swift` file
 
 ![SafeArea](https://github.com/jasonelle/jasonelle/assets/292738/e23f5a5e-5c34-4fa0-bc93-b65e722621d9)
 
