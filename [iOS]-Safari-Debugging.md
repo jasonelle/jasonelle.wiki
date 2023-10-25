@@ -17,3 +17,6 @@ More details in the [Phoenix Wiki](https://github.com/kasper/phoenix/wiki/Attach
 If the simulator does not appear. Try closing Safari and restart the simulator. The simulator must be open before Safari.
 
 [Activate Safari Web Inspector](https://developer.apple.com/library/archive/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
+
+
+![Captura de Pantalla 2023-10-25 a la(s) 10 56 51](https://github.com/jasonelle/jasonelle/assets/292738/e16f247b-86ff-4379-9909-f1f1c5e4f1ec)
